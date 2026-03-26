@@ -1,0 +1,12 @@
+{
+  "name": "wix-web-audit-tool",
+  "version": "1.0.0",
+  "description": "A web-based site audit tool powered by Playwright automation",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Audit Tool</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container" id="app-container">
+    <!-- Header Section -->
+    <header class="app-header">
+      <h1>Web Audit Tool</h1>
+      <p class="subtitle">Audit one or more websites side by side — powered by Playwright</p>
+    </header>
+
+    <!-- Audit Form with dynamic URL inputs -->
+    <form id="audit-form" class="audit-form">
+      <div id="url-inputs" class="url-inputs">
+        <!-- First URL row (cannot be removed) -->
+        <div class="url-row">
+          <input
+            type="url"
+            class="url-field"
+            placeholder="https://example.com"
+            required
+            autocomplete="url"
+          >
+        </div>
+      </div>
+      <div class="form-actions">
+        <button type="button" id="add-url-btn" class="btn-secondary">+ Add URL to Compare</button>
+        <button type="submit" id="run-btn" class="btn-primary">Run Audit</button>
+      </div>
+    </form>
+
+    <!-- Loading Spinner (hidden by default) -->
+    <div id="spinner" class="spinner-container hidden">
+      <div class="spinner"></div>
+      <p id="spinner-text">Running audit... This may take a few seconds.</p>
+    </div>
+
+    <!-- Error Banner (hidden by default) -->
+    <div id="error" class="error-banner hidden"></div>
+
+    <!-- Single Result Section (hidden by default) -->
+    <div id="results" class="results-section hidden">
+      <!-- Populated dynamically by app.js -->
+    </div>
+
+    <!-- Comparison Section (hidden by default) -->
+    <div id="comparison" class="comparison-section hidden">
+      <!-- Populated dynamically by app.js -->
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
